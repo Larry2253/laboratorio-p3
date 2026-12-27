@@ -1,12 +1,16 @@
-# Laboratorio P3 / Laboratori P3
+# Laboratorio P3 · Biblioteca de recursos
 
-JDK 26. Este proyecto está incompleto a propósito / Este projecte està incomplet a propòsit.
+Proyecto Maven en **JDK 26** con tres clases de modelo encapsuladas y un programa cliente que reproduce los seis escenarios de aceptación (`L1`–`L6`).
 
-Desde esta carpeta / Des d’esta carpeta:
+## Estructura y dependencias
+- `es.ies.p3.laboratorio.modelo.Participante`: representa a la persona titular con nombre normalizado (sin dependencias propias).
+- `es.ies.p3.laboratorio.modelo.RecursoFormativo`: controla la capacidad mínima (`1`) y las plazas ocupadas (sin dependencias propias).
+- `es.ies.p3.laboratorio.modelo.Reserva`: asocia un `Participante` y un `RecursoFormativo` y coordina la confirmación mediante su API pública sin duplicar contadores.
+- `es.ies.p3.laboratorio.app.DemoLaboratorio`: punto de entrada que ejecuta los escenarios `L1`–`L6` y la comprobación extra de `reservar()`.
 
-    mvn -q clean compile
-    java -cp target/classes es.ies.p3.laboratorio.app.DemoLaboratorio
+## Compilación y ejecución
+Ejecutar **desde la carpeta raíz `laboratorio-p3/`** (donde se encuentra `pom.xml`):
 
-La salida inicial incluye «Confirmación provisional=false». Completa las tres clases siguiendo la guía, sin copiar una solución. / L’eixida inicial inclou «Confirmación provisional=false». Completa les tres classes seguint la guia, sense copiar una solució.
-
-Los seis escenarios se incorporan al programa cliente / Els sis escenaris s’incorporen al programa client.
+```bash
+mvn -q clean compile
+java -cp target/classes es.ies.p3.laboratorio.app.DemoLaboratorio
