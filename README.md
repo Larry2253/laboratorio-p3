@@ -14,3 +14,10 @@ Ejecutar **desde la carpeta raíz `laboratorio-p3/`** (donde se encuentra `pom.x
 ```bash
 mvn -q clean compile
 java -cp target/classes es.ies.p3.laboratorio.app.DemoLaboratorio
+```
+
+## Documentación de la entrega
+- Diseño previo de las tres clases: [`FICHA_NO_UML.md`](FICHA_NO_UML.md)
+- Predicciones y salidas reales (`L1`–`L6`): [`REGISTRO_ESCENARIOS.md`](REGISTRO_ESCENARIOS.md)
+- Revisión y autocontrol: [`REVISION.md`](REVISION.md)
+- Registro de uso de IA: [`REGISTRO_IA.md`](REGISTRO_IA.md)
