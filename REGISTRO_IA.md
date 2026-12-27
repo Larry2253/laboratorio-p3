@@ -4,7 +4,7 @@
 Contrastar el diseño de las tres clases de `laboratorio-p3`, revisar encapsulación frente a la rúbrica pública y comprobar que las políticas de constructores encajaran con los escenarios `L1`–`L6`.
 
 **Diseño humano previo: fecha o commit:**
-21/12/2026 — `FICHA_NO_UML.md` completado antes de cerrar el código final.
+27/12/2026 — `FICHA_NO_UML.md` completado antes de cerrar el código final.
 
 **Propuesta recibida o material de contraste:**
 Gemini propuso inicialmente lanzar `IllegalArgumentException` ante `capacidad <= 0` y ante nombres en blanco o `null`, y sugirió un método auxiliar con `Runnable` y lambdas para probar constructores en `DemoLaboratorio`.
